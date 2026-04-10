@@ -1,0 +1,3 @@
+/home/user/documents
+/var/log/messages
+/etc/passwd
